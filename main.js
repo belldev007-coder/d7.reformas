@@ -8,7 +8,7 @@
    somente dígitos). Ex.: 5511999999999
    ============================================================ */
 var CONFIG = {
-  whatsappNumber: "5511999999999",
+  whatsappNumber: "5561996292927",
   defaultMessage:
     "Olá! Vim pelo site da D7 Reformas & Manutenções e gostaria de falar com vocês."
 };
@@ -90,7 +90,7 @@ var CATEGORIES = {
    ============================================================ */
 function waLink(message) {
   return (
-    "https://wa.me/" +
+    "https://wa.me/5561996292927" +
     CONFIG.whatsappNumber +
     "?text=" +
     encodeURIComponent(message || CONFIG.defaultMessage)
