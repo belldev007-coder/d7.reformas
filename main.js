@@ -5,7 +5,7 @@
 /* ============================================================
    CONFIGURAÇÃO
    Altere aqui o número do WhatsApp (formato: DDI + DDD + número,
-   somente dígitos). Ex.: 5511999999999
+   somente dígitos). Ex.: 5561996292927
    ============================================================ */
 var CONFIG = {
   whatsappNumber: "5561996292927",
@@ -90,7 +90,7 @@ var CATEGORIES = {
    ============================================================ */
 function waLink(message) {
   return (
-    "https://wa.me/5561996292927" +
+    "https://wa.me/" +
     CONFIG.whatsappNumber +
     "?text=" +
     encodeURIComponent(message || CONFIG.defaultMessage)
