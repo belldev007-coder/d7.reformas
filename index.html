@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="D7 Reformas & Manutenções — Elétrica, iluminação, automação, gesso, pintura e reformas. Do projeto ao acabamento. Solicite um orçamento pelo WhatsApp.">
+  <title>D7 Reformas & Manutenções | Elétrica, Iluminação, Gesso, Pintura e Reformas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="D7 Reformas e Manutenções">
+        <span class="logo__mark">D7</span>
+        <span class="logo__text">D7 <strong>Reformas &amp; Manutenções</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="#" class="btn btn--whatsapp btn--sm nav-cta" data-whatsapp-link>
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Falar no WhatsApp
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__badge reveal">Reformas &amp; Manutenções</span>
+          <h1 class="hero__title reveal">Transformamos sua casa com <span class="accent">qualidade</span> e <span class="accent">profissionalismo</span></h1>
+          <p class="hero__subtitle reveal">Elétrica, automação, iluminação, gesso, pintura e reformas. Do projeto ao acabamento, cuidamos de tudo para você.</p>
+          <div class="hero__actions reveal">
+            <a href="#orcamento" class="btn btn--primary">Solicitar Orçamento</a>
+            <a href="#" class="btn btn--ghost" data-whatsapp-link>
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Falar direto no WhatsApp
+            </a>
+          </div>
+          <ul class="hero__tags reveal">
+            <li>Elétrica</li>
+            <li>Iluminação</li>
+            <li>Automação</li>
+            <li>Gesso</li>
+            <li>Pintura</li>
+            <li>Reformas</li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Ambiente reformado com acabamento moderno e iluminação aconchegante" class="hero__img">
+          <div class="hero__card">
+            <span class="hero__card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </span>
+            <p class="hero__card-title"><strong>Orçamento rápido</strong><br><span>Resposta pelo WhatsApp</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Nossos serviços</span>
+          <h2>Serviços completos para sua casa</h2>
+          <p>Da elétrica ao acabamento, oferecemos soluções integradas para transformar o seu espaço.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Elétrica -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2 3 14h6l-1 8 10-12h-6l1-8z"/>
+              </svg>
+            </div>
+            <h3>Elétrica</h3>
+            <p>Instalação, reparos e modernização de instalações elétricas com segurança e responsabilidade.</p>
+            <a href="#orcamento" class="service-card__link" data-category="eletrica">Solicitar orçamento</a>
+          </article>
+
+          <!-- Iluminação -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.6 10.8c-.65.5-1 1.2-1 2H9.4c0-.8-.35-1.5-1-2A6 6 0 0 1 12 3z"/>
+              </svg>
+            </div>
+            <h3>Iluminação</h3>
+            <p>Projetos de iluminação e instalação de luminárias para valorizar cada ambiente da sua casa.</p>
+            <a href="#orcamento" class="service-card__link" data-category="iluminacao">Solicitar orçamento</a>
+          </article>
+
+          <!-- Automação -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                <path d="M12 18h.01"/>
+              </svg>
+            </div>
+            <h3>Automação</h3>
+            <p>Tecnologia e praticidade: automação residencial, segurança e controle dos ambientes pelo celular.</p>
+            <a href="#orcamento" class="service-card__link" data-category="automacao">Solicitar orçamento</a>
+          </article>
+
+          <!-- Gesso / Forro -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9.5 12 4l9 5.5v6L12 21l-9-5.5v-6z"/>
+                <path d="M3 9.5 12 15l9-5.5M12 15v6"/>
+              </svg>
+            </div>
+            <h3>Gesso &amp; Forro Acartonado</h3>
+            <p>Forros, sancas, molduras e nichos em gesso e drywall para acabamentos elegantes.</p>
+            <a href="#orcamento" class="service-card__link" data-category="gesso">Solicitar orçamento</a>
+          </article>
+
+          <!-- Pintura -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 19 7-7 3 3-7 7-3-3z"/>
+                <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                <path d="m2 2 7.586 7.586"/>
+                <circle cx="11" cy="11" r="2"/>
+              </svg>
+            </div>
+            <h3>Pintura</h3>
+            <p>Pintura interna e externa com acabamento impecável e preparação correta das superfícies.</p>
+            <a href="#orcamento" class="service-card__link" data-category="pintura">Solicitar orçamento</a>
+          </article>
+
+          <!-- Reformas -->
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Reformas</h3>
+            <p>Reformas residenciais e comerciais do projeto ao acabamento, com organização e cuidado.</p>
+            <a href="#orcamento" class="service-card__link" data-category="reforma">Solicitar orçamento</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="section section--gray" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Como funciona</span>
+          <h2>Simples, rápido e sem complicação</h2>
+          <p>Do primeiro contato à entrega, você acompanha tudo pelo WhatsApp.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step__number">01</span>
+            <h3>Solicite o orçamento</h3>
+            <p>Preencha o formulário ou fale direto com a gente pelo WhatsApp.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">02</span>
+            <h3>Avaliação do local</h3>
+            <p>Combinamos uma visita para entender o trabalho e as suas necessidades.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">03</span>
+            <h3>Receba a proposta</h3>
+            <p>Você recebe um orçamento claro e sem compromisso para análise.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">04</span>
+            <h3>Execução com qualidade</h3>
+            <p>Realizamos o serviço com cuidado, limpeza e acabamento impecável.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMULÁRIO DE ORÇAMENTO ============ -->
+    <section class="section section--quote" id="orcamento">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Orçamento sem compromisso</span>
+          <h2>Peça seu orçamento em 3 passos</h2>
+          <p>Preencha os dados abaixo e receba sua proposta pelo WhatsApp.</p>
+        </div>
+
+        <div class="quote">
+          <div class="quote__form">
+            <div class="quote__steps">
+              <span class="quote__step is-active" data-step-label="1">1. Categoria</span>
+              <span class="quote__step" data-step-label="2">2. Serviço</span>
+              <span class="quote__step" data-step-label="3">3. Dados</span>
+              <span class="quote__step" data-step-label="4">4. Contato</span>
+            </div>
+
+            <!-- Passo 1: Categoria -->
+            <div class="form-step is-active" data-step="1">
+              <h3>Qual serviço você precisa?</h3>
+              <p class="form-step__hint">Escolha uma categoria para começarmos.</p>
+              <div class="category-grid" id="categoryGrid">
+                <button type="button" class="category-card" data-category="eletrica">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h6l-1 8 10-12h-6l1-8z"/></svg>
+                  </span>
+                  <span>Elétrica</span>
+                </button>
+                <button type="button" class="category-card" data-category="iluminacao">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.6 10.8c-.65.5-1 1.2-1 2H9.4c0-.8-.35-1.5-1-2A6 6 0 0 1 12 3z"/></svg>
+                  </span>
+                  <span>Iluminação</span>
+                </button>
+                <button type="button" class="category-card" data-category="automacao">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                  </span>
+                  <span>Automação</span>
+                </button>
+                <button type="button" class="category-card" data-category="gesso">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5v6L12 21l-9-5.5v-6z"/><path d="M3 9.5 12 15l9-5.5M12 15v6"/></svg>
+                  </span>
+                  <span>Gesso</span>
+                </button>
+                <button type="button" class="category-card" data-category="pintura">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                  </span>
+                  <span>Pintura</span>
+                </button>
+                <button type="button" class="category-card" data-category="reforma">
+                  <span class="category-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                  </span>
+                  <span>Reforma</span>
+                </button>
+              </div>
+              <div class="form-step__actions">
+                <button type="button" class="btn btn--primary" id="btnStep1">Continuar</button>
+              </div>
+            </div>
+
+            <!-- Passo 2: Serviço + descrição -->
+            <div class="form-step" data-step="2">
+              <h3>Detalhe o serviço</h3>
+              <p class="form-step__hint" id="step2Category">Categoria: —</p>
+
+              <div class="field">
+                <label for="service">Serviço específico <span class="req">*</span></label>
+                <select id="service" name="service">
+                  <option value="">Selecione o serviço</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="description">Descrição do trabalho <span class="req">*</span></label>
+                <textarea id="description" name="description" rows="4" placeholder="Descreva o que precisa ser feito..."></textarea>
+              </div>
+
+              <div class="field">
+                <label for="photos">Fotos do local <span class="opt">(opcional)</span></label>
+                <input type="file" id="photos" name="photos" accept="image/*" multiple>
+                <span class="field__note" id="photosNote">Você poderá enviar as fotos pelo WhatsApp.</span>
+              </div>
+
+              <div class="form-step__actions">
+                <button type="button" class="btn btn--ghost btn--back" data-back="1">Voltar</button>
+                <button type="button" class="btn btn--primary" id="btnStep2">Continuar</button>
+              </div>
+            </div>
+
+            <!-- Passo 3: Dados do imóvel -->
+            <div class="form-step" data-step="3">
+              <h3>Dados do imóvel</h3>
+              <p class="form-step__hint">Para dimensionarmos a visita e o prazo.</p>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="city">Cidade <span class="req">*</span></label>
+                  <input type="text" id="city" name="city" placeholder="Ex: São Paulo">
+                </div>
+                <div class="field">
+                  <label for="neighborhood">Bairro <span class="req">*</span></label>
+                  <input type="text" id="neighborhood" name="neighborhood" placeholder="Ex: Moema">
+                </div>
+                <div class="field">
+                  <label for="propertyType">Tipo de imóvel <span class="req">*</span></label>
+                  <select id="propertyType" name="propertyType">
+                    <option value="">Selecione</option>
+                    <option value="Apartamento">Apartamento</option>
+                    <option value="Casa">Casa</option>
+                    <option value="Comércio">Comércio</option>
+                    <option value="Escritório">Escritório</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="deadline">Prazo desejado <span class="req">*</span></label>
+                  <select id="deadline" name="deadline">
+                    <option value="">Selecione</option>
+                    <option value="Urgente">Urgente</option>
+                    <option value="Em até 15 dias">Em até 15 dias</option>
+                    <option value="De 15 a 30 dias">De 15 a 30 dias</option>
+                    <option value="Mais de 30 dias">Mais de 30 dias</option>
+                    <option value="Sem prazo definido">Sem prazo definido</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-step__actions">
+                <button type="button" class="btn btn--ghost btn--back" data-back="2">Voltar</button>
+                <button type="button" class="btn btn--primary" id="btnStep3">Continuar</button>
+              </div>
+            </div>
+
+            <!-- Passo 4: Contato -->
+            <div class="form-step" data-step="4">
+              <h3>Seus dados de contato</h3>
+              <p class="form-step__hint">Enviaremos sua proposta pelo WhatsApp.</p>
+
+              <div class="quote__summary" id="quoteSummary"></div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Nome <span class="req">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="Seu nome" autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="whatsapp">WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" inputmode="tel" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-step__actions">
+                <button type="button" class="btn btn--ghost btn--back" data-back="3">Voltar</button>
+                <button type="submit" class="btn btn--whatsapp" id="btnSubmit">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                  </svg>
+                  Solicitar orçamento pelo WhatsApp
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="quote__aside">
+            <h3>Prefere falar direto?</h3>
+            <p>Chame a D7 no WhatsApp e tire suas dúvidas agora mesmo, sem precisar preencher o formulário.</p>
+            <a href="#" class="btn btn--whatsapp btn--block" data-whatsapp-link>
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Falar direto no WhatsApp
+            </a>
+            <ul class="quote__aside-list">
+              <li>Resposta rápida</li>
+              <li>Orçamento sem compromisso</li>
+              <li>Atendimento humanizado</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUE ESCOLHER ============ -->
+    <section class="section" id="porque">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Por que escolher a D7</span>
+          <h2>Um único parceiro para todo o seu projeto</h2>
+          <p>Trabalhamos para que você tenha tranquilidade do início ao fim.</p>
+        </div>
+
+        <div class="reasons-grid">
+          <div class="reason">
+            <span class="reason__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 6V4m0 16v-2m6-6h2M4 12h2m10.95-4.95 1.41-1.41M5.64 17.66l1.41-1.41M17.66 17.66l1.41 1.41M6.34 6.34l1.41 1.41"/><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+              </svg>
+            </span>
+            <h3>Profissionais qualificados</h3>
+            <p>Equipe preparada e atenta aos detalhes, com respeito ao seu espaço.</p>
+          </div>
+          <div class="reason">
+            <span class="reason__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+              </svg>
+            </span>
+            <h3>Segurança e responsabilidade</h3>
+            <p>Serviços de elétrica e reformas executados com as devidas precauções.</p>
+          </div>
+          <div class="reason">
+            <span class="reason__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.5 1 6 2.5L21 8"/><path d="M21 3v5h-5"/><path d="M12 7v5l3 3"/>
+              </svg>
+            </span>
+            <h3>Do projeto ao acabamento</h3>
+            <p>Elétrica, gesso, pintura e reformas integrados em um único atendimento.</p>
+          </div>
+          <div class="reason">
+            <span class="reason__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <h3>Atendimento próximo</h3>
+            <p>Você acompanha cada etapa e tira dúvidas direto pelo WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <!-- Fotos ilustrativas (banco de imagens). Substitua pelas fotos reais dos seus trabalhos. -->
+    <section class="section section--gray" id="galeria">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Galeria</span>
+          <h2>Trabalhos realizados</h2>
+          <p>Um pouco do que fazemos em elétrica, iluminação, gesso, pintura e reformas.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall">
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80" alt="Profissional realizando instalação elétrica" loading="lazy">
+            <figcaption><span class="gallery__tag">Elétrica</span>Instalação elétrica</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80" alt="Lâmpadas de filamento em ambiente aconchegante" loading="lazy">
+            <figcaption><span class="gallery__tag">Iluminação</span>Projeto de iluminação</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80" alt="Acabamento de pintura em parede" loading="lazy">
+            <figcaption><span class="gallery__tag">Pintura</span>Acabamento impecável</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=900&q=80" alt="Estrutura de forro acartonado em obra" loading="lazy">
+            <figcaption><span class="gallery__tag">Gesso</span>Forro acartonado</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--tall">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Reforma de cozinha planejada" loading="lazy">
+            <figcaption><span class="gallery__tag">Reforma</span>Reforma de cozinha</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" alt="Sala de estar após reforma" loading="lazy">
+            <figcaption><span class="gallery__tag">Reforma</span>Sala de estar reformada</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" alt="Banheiro moderno reformado" loading="lazy">
+            <figcaption><span class="gallery__tag">Reforma</span>Reforma de banheiro</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=80" alt="Dispositivo de automação residencial" loading="lazy">
+            <figcaption><span class="gallery__tag">Automação</span>Automação residencial</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__media">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80" alt="Ambiente reformado com cozinha planejada" loading="lazy">
+        </div>
+        <div class="about__content">
+          <span class="section__tag">Sobre a D7</span>
+          <h2>Transformar ambientes com cuidado e dedicação</h2>
+          <p>A D7 Reformas &amp; Manutenções é uma empresa dedicada a transformar casas e ambientes com qualidade, organização e atenção aos detalhes. Atuamos com elétrica, iluminação, automação, gesso, pintura e reformas em geral.</p>
+          <p>Nosso compromisso é entender o que você precisa e cuidar de tudo do início ao fim — do projeto ao acabamento — sempre com comunicação clara e orçamento sem surpresas.</p>
+          <ul class="about__list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              Atendimento com foco em qualidade
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              Orçamento claro e sem compromisso
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              Do projeto ao acabamento
+            </li>
+          </ul>
+          <a href="#orcamento" class="btn btn--primary">Solicitar um orçamento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <!-- Depoimentos de exemplo. Substitua pelos depoimentos reais dos seus clientes. -->
+    <section class="section section--gray" id="depoimentos">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">Depoimentos</span>
+          <h2>O que dizem sobre nosso trabalho</h2>
+          <p>A satisfação de quem confia na D7 é o nosso maior retorno.</p>
+        </div>
+
+        <div class="testimonials">
+          <figure class="testimonial">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote>"O serviço foi impecável, do início ao fim. Comunicação clara, pontualidade e um acabamento que superou a expectativa."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar">C</span>
+              <span><strong>Cliente D7</strong><br><span>Reforma de cozinha</span></span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote>"Fizeram toda a parte elétrica e o gesso do apartamento. Tudo organizado, limpo e dentro do prazo combinado."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar">M</span>
+              <span><strong>Cliente D7</strong><br><span>Elétrica e gesso</span></span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote>"Do orçamento ao acabamento, tudo transparente. Recomendo para quem busca qualidade e tranquilidade na reforma."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar">A</span>
+              <span><strong>Cliente D7</strong><br><span>Reforma completa</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <h2>Pronto para transformar sua casa?</h2>
+        <p>Solicite seu orçamento agora e receba uma proposta clara e sem compromisso.</p>
+        <div class="cta__actions">
+          <a href="#orcamento" class="btn btn--gold">Solicitar Orçamento</a>
+          <a href="#" class="btn btn--outline-light" data-whatsapp-link>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Falar direto no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#inicio" class="logo logo--footer">
+            <span class="logo__mark">D7</span>
+            <span class="logo__text">D7 <strong>Reformas &amp; Manutenções</strong></span>
+          </a>
+          <p>Elétrica, iluminação, automação, gesso, pintura e reformas. Do projeto ao acabamento, cuidamos de tudo para você.</p>
+          <div class="footer__social">
+            <!-- Adicione aqui os links das redes sociais da D7 -->
+            <a href="#" aria-label="Instagram da D7" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook da D7" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp da D7" title="WhatsApp" data-whatsapp-link>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Elétrica</a></li>
+            <li><a href="#servicos">Iluminação</a></li>
+            <li><a href="#servicos">Automação</a></li>
+            <li><a href="#servicos">Gesso &amp; Forro</a></li>
+            <li><a href="#servicos">Pintura</a></li>
+            <li><a href="#servicos">Reformas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <ul>
+            <li>
+              <!-- Altere os telefones abaixo -->
+              <a href="tel:+5511999999999" title="Ligar para a D7">(11) 99999-9999</a>
+            </li>
+            <li>
+              <a href="#" data-whatsapp-link title="WhatsApp da D7">WhatsApp</a>
+            </li>
+            <li>
+              <!-- Altere o e-mail abaixo -->
+              <a href="mailto:contato@d7reformas.com.br" title="Enviar e-mail">contato@d7reformas.com.br</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Localização &amp; Horário</h4>
+          <ul>
+            <li>
+              <!-- Altere a cidade de atendimento -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              São Paulo e região
+            </li>
+            <li>
+              <!-- Altere os horários de atendimento -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Seg a Sex: 8h às 18h<br>Sáb: 8h às 12h
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> D7 Reformas &amp; Manutenções. Todos os direitos reservados.</p>
+        <p>Orçamento sem compromisso pelo WhatsApp.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="#" class="whatsapp-float" data-whatsapp-link aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
